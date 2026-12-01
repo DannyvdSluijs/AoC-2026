@@ -13,8 +13,8 @@
     "require": {
         "php": "^8.4",
         "ext-curl": "*",
-        "rector/rector": "^1.2.10",
-        "phpstan/phpstan": "^1.12.34"
+        "rector/rector": "^2.9",
+        "phpstan/phpstan": "^2.3"
     },
     "autoload": {
         "psr-4": {
