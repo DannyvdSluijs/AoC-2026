@@ -34,7 +34,12 @@ if (($argv[2] ?? '') === 'input') {
 }
 
 $className = sprintf("\Dannyvdsluijs\AdventOfCode2026\Day%02d", $argv[1]);
-$object = new $className();
+try {
+    $object = new $className();
+} catch (Error $e) {
+    printf("Error: %s, perhaps execute './%s %d input' ?\n", $e->getMessage(), basename(__FILE__), $argv[1]);
+    exit(1);
+}
 $part = (int) ($argv[2] ?? 1);
 
 $time_start = microtime(true);
