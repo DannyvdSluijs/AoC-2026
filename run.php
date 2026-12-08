@@ -5,7 +5,7 @@ declare(strict_types=1);
 
 require_once 'vendor/autoload.php';
 
-ini_set('memory_limit','2048M');
+ini_set('memory_limit','-1');
 
 if ($argc < 2 || $argc > 3 || !is_numeric($argv[1])) {
     print("Usage ./run.php <day> [part]\r\nPossible values for part are: 'input', 1 or 2");
